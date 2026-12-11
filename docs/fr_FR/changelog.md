@@ -6,6 +6,11 @@
 
 # 11/12/2026
 
+- Les équipements ne sont plus sauvegardés chaque nuit si leur type de pile n'a pas changé
+- Mise à jour du plugin : les équipements sans modèle connu sont ignorés (plus de warnings PHP)
+- Affichage d'un équipement : seul le dossier de son modèle est parcouru pour lister les images
+- Envoi au démon : les erreurs (démon arrêté) sont désormais indiquées dans les logs du plugin
+- Démon : nettoyage du code (sans changement de fonctionnement)
 - Un module refusé (banni ou incomplet) n'interrompt plus le traitement des autres modules reçus en même temps
 - Correction de l'image des équipements sans image choisie et des images de la fenêtre Santé
 
