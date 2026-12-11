@@ -4,6 +4,11 @@
 >
 >Pour rappel s'il n'y a pas d'information sur la mise à jour, c'est que celle-ci concerne uniquement de la mise à jour de documentation, de traduction ou de texte
 
+# 11/12/2026
+
+- Un module refusé (banni ou incomplet) n'interrompt plus le traitement des autres modules reçus en même temps
+- Correction de l'image des équipements sans image choisie et des images de la fenêtre Santé
+
 # 21/03/2025
 
 - Correction d'un bug dans le démon (`AttributeError: 'dict' object has no attribute 'has_key'`)
