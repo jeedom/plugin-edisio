@@ -4,6 +4,10 @@
 >
 >Pour rappel s'il n'y a pas d'information sur la mise à jour, c'est que celle-ci concerne uniquement de la mise à jour de documentation, de traduction ou de texte
 
+# 14/12/2026
+
+- Démarrage du démon : courte pause (50 ms) entre l'envoi des identifiants des modules
+
 # 11/12/2026
 
 - Les équipements ne sont plus sauvegardés chaque nuit si leur type de pile n'a pas changé
