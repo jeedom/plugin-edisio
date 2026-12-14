@@ -189,7 +189,8 @@ class edisio extends eqLogic {
 		/** @var edisio */
 		foreach (self::byType('edisio') as $eqLogic) {
 			$eqLogic->allowDevice();
-			usleep(300000);
+			// Laisse au serveur socket du démon (une connexion à la fois) le temps de traiter l'envoi
+			usleep(50000);
 		}
 	}
 
