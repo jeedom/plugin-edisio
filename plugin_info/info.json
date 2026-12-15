@@ -17,8 +17,10 @@
     "category": "automation protocol",
     "hasOwnDeamon": true,
     "hasDependency": true,
-    "changelog": "https:\/\/doc.jeedom.com\/#language#\/plugins\/automation protocol\/edisio\/changelog",
-    "documentation": "https:\/\/doc.jeedom.com\/#language#\/plugins\/automation protocol\/edisio\/",
+    "changelog": "https://doc.jeedom.com/plugins/automation protocol/edisio/#language#/changelog",
+    "documentation": "https://doc.jeedom.com/plugins/automation protocol/edisio/#language#/",
+    "documentation_beta": "https://doc.jeedom.com/plugins/automation protocol/edisio/beta/#language#/",
+    "changelog_beta": "https://doc.jeedom.com/plugins/automation protocol/edisio/beta/#language#/changelog",
     "language": [
         "fr_FR",
         "en_US",
