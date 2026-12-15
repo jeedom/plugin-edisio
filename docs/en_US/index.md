@@ -1,107 +1,107 @@
 # Edisio
 
-Plugin to use the Edisio protocol with Jeedom
+Plugin that allows you to use the Edisio protocol with Jeedom
 
-# Configuration
+# Setup
 
-The edisio plugin allows you to communicate with all the peripherals compatible with the edisio USB module.
+The edisio plugin allows you to communicate with all devices compatible with the edisio USB module.
 
-## Plugin configuration
+## Plugin Configuration
 
-After downloading the plugin, you just need to activate it and set the port to auto. After saving the demon should launch. The plugin is already configured by default; you don't have to do anything more. However you can modify this configuration. Here is the detail (some parameters may only be visible in expert mode) :
+After downloading the plugin, simply activate it and set the port to "auto." Once you save the settings, the daemon should start. The plugin is already configured by default, so you don't need to do anything else. However, you can modify this configuration. Here are the details (some settings may only be visible in expert mode):
 
 ![edisio1](../images/edisio1.JPG)
 
--   **Dependencies** : this part gives you the status of the dependencies, if they are not OK you can either launch them by hand or wait 5 min, Jeedom will launch them by itself.
--   **Daemon** : this part gives you the status of the demon (both local and remote), if it is not OK you can either launch it by hand or wait 5 min, Jeedom will launch it by itself.
--   **Setup** : This part allows you to configure the general parameters of the plugin.
-    -   *Ban the following IDs* : allows to give a list of edisio identifiers to Jeedom so that it does not create the corresponding equipment. Identifiers must be separated by spaces. Example : "1356AD87 DB54AF".
--   **Local demon** : local configuration parameters (or remote, depending on the title) of the daemon.
-    -   *Edisio port* : the USB port on which your edisio interface is connected.
+-   **Dependencies**: This section shows you the status of the dependencies. If they are not OK, you can either run them manually or wait 5 minutes; Jeedom will run them automatically.
+-   **Daemon**: This section shows you the daemon’s status (both locally and remotely). If it’s not OK, you can either start it manually or wait 5 minutes; Jeedom will start it automatically.
+-   **Configuration**: This section allows you to configure the plugin's general settings.
+    -   *Block the following IDs*: Allows you to provide Jeedom with a list of Edisio IDs so that it does not create the corresponding devices. The IDs must be separated by spaces. Example: "1356AD87 DB54AF".
+-   **Local daemon**: local (or remote, depending on the label) configuration settings for the daemon.
+    -   *Edisio port*: the USB port to which your Edisio interface is connected.
         > **Tip**
-        >
-        > If you do not know which USB port is used, you can simply indicate "Auto".
-    -   *Internal socket port (dangerous modification, must be the same value on all edisio deported Jeedoms)* : allows to modify the internal communication port of the daemon.
+>
+        > If you don't know which USB port is being used, you can simply select "Auto."
+    -   *Internal port (dangerous modification; must be the same value on all remote Edisio Jeedom devices)*: allows you to change the daemon's internal port.
 
 > **Important**
 >
-> Change only if you know what you are doing.
+> Only change this if you know what you're doing.
 
-To launch the daemon in debug it is enough at the level of the configuration of the logs of the plugin to put in debug, to save and to restart the daemon.
+To start the daemon in debug mode, simply set the plugin's log configuration to "debug," save the settings, and restart the daemon.
 
 > **Important**
 >
-> In this mode, the demon is very talkative. Once the debug is finished, don't forget to click on "Restart" to exit the debug mode !!
+> In this mode, the daemon logs a lot of information. Once debugging is complete, don't forget to click "Restart" to exit debug mode!!
 
-## Equipment configuration
+## Device Setup
 
-The configuration of edisio equipment is accessible from the plugin menu :
+You can access the edisio device settings from the plugin menu:
 
 ![edisio10](../images/edisio10.JPG)
 
-This is what the edisio plugin page looks like (here with already 4 devices) :
+Here's what the Edisio plugin page looks like (shown here with 4 devices already added):
 
 ![edisio2](../images/edisio2.JPG)
 
 > **Tip**
 >
-> As in many places on Jeedom, putting the mouse to the far left brings up a quick access menu (you can from your profiles always leave it visible)
+> As is the case in many places on Jeedom, moving the mouse all the way to the left brings up a quick-access menu (you can set it to always be visible from your profile)
 
-You will find here :
+Here you'll find:
 
--   a button to manually create an equipment
--   a button to switch to inclusion
--   a button to display the configuration of the plugin
--   a button that gives you the health status of all your Edisio equipment
--   finally below you find the list of your equipment
+-   a button to manually create a device
+-   a button to switch to "in" mode
+-   a button to display the plugin's configuration
+-   A button that shows you the status of all your Edisio devices
+-   Finally, below you'll find a list of your devices
 
-Once you click on one of them, you get :
+Once you click on one of them, you'll see:
 
 ![edisio3](../images/edisio3.JPG)
 
-Here you find all the configuration of your equipment :
+Here you'll find all the settings for your equipment:
 
--   Edisio device name : name of your edisio equipment
--   ID : the ID of your probe (to be changed only with full knowledge of the facts))
--   Activate : makes your equipment active
--   Visible : makes it visible on the dashboard
--   Parent object : indicates the parent object to which the equipment belongs
--   Category : equipment categories (it can belong to several categories)
--   Do not check battery : tells Jeedom not to alert you if the equipment sends a low battery frame (some modules do not handle this info correctly and generate false alerts)
--   Maximum time allowed between 2 messages (min) : the maximum time allowed between 2 messages before Jeedom declares the equipment as a timeout". Attention this parameter requires having configured the option "Force the repetition of messages every (min)" and it must be greater than this value
--   Comment : allows you to put comments on the equipment (ex : battery changed on XX / XX /XXXX)
--   Equipment : allows you to define the model of your equipment (to be configured only for manual creation of equipment, in automatic Jeedom configures this field alone)
--   Creation : gives you the date of creation of the equipment
--   Communication : gives you the date of last communication with the equipment (can be empty in the case of a socket for example)
--   Drums : equipment battery level
--   Status : equipment status (can be timeout for example)
+-   Edisio device name: name of your Edisio device
+-   ID: Your sensor's ID (do not change unless you know what you're doing)
+-   Activate: Turns your device active
+-   Visible: Makes it visible on the dashboard
+-   Parent object: Specifies the parent object to which the device belongs
+-   Category: Equipment categories (it may belong to multiple categories)
+-   Do not check the battery: tells Jeedom not to alert you if the device sends a low-battery message (some modules do not handle this information correctly and generate false alerts)
+-   Maximum allowed interval between 2 messages (min): The maximum allowed interval between 2 messages before Jeedom declares the device to have "timed out." Note that this setting requires the "Force message repetition every (min)" option to be configured, and it must be greater than that value.
+-   Comment: Allows you to add comments about the device (e.g., battery replaced on XX/XX/XXXX)
+-   Device: Allows you to specify the model of your device (this field should only be configured when creating a device manually; when creating a device automatically, Jeedom fills in this field on its own)
+-   Creation: shows you the creation date of the device
+-   Communication: Shows the date of the last communication with the device (may be blank in the case of a power outlet, for example)
+-   Battery: device battery level
+-   Status: status of the device (e.g., timeout)
 
-Below you find the list of orders :
+Below is a list of commands:
 
 -   the name displayed on the dashboard
 -   type and subtype
--   the information key if it is an info, or the hexadecimal code to send when it is an action. The configurations allow these fields to be filled in automatically (you have to create the equipment, choose the configuration then save)
--   "Status feedback value "and" Duration before status feedback" : allows to indicate to Jeedom that after a change on the information its value must return to Y, X min after the change. Example : in the case of a presence detector which emits only during a presence detection, it is useful to set for example 0 in value and 4 in duration, so that 4 min after a detection of movement (and s' there has been no news since) Jeedom resets the value of the information to 0 (no more movement detected)
--   Historize : allows to historize the data
--   Show : allows to display the data on the dashboard
--   Event : in the case of edisio this box must always be checked because you cannot query an edisio module
--   Unit : data unit (can be empty)
--   min / max : data bounds (may be empty)
--   Advanced configuration (small notched wheels) : displays the advanced configuration of the command (logging method, widget, etc.))
--   Test : Used to test the command
--   Delete (sign -) : allows to delete the command
+-   the information key if it’s a piece of information, or the hexadecimal code to be sent if it’s an action. The configurations allow you to fill in these fields automatically (you must create the device, select the configuration, and then save).
+-   "Status Return Value" and "Time Before Status Return": These settings allow you to tell Jeedom that, after a change in the information, its value should return to Y, X minutes after the change. Example: In the case of a motion sensor that only transmits when motion is detected, it is useful to set the value to 0 and the duration to 4, so that 4 minutes after motion is detected (and if no new motion has been detected since then), Jeedom resets the value to 0 (no more motion detected).
+-   log: allows you to log data
+-   Display: Displays the data on the dashboard
+-   event: In the case of Edisio, this box must always be checked because you cannot query an Edisio module
+-   unit: data unit (may be empty)
+-   min/max: data bounds (may be empty)
+-   Advanced settings (small cogwheel icons): allows you to view the command’s advanced settings (logging method, widget, etc.)
+-   Test: allows you to test the command
+-   delete (minus sign): deletes the command
 
-## Operation on edisio equipment
+## Maintenance on Edisio equipment
 
-At the top of your equipment configuration page, you have 3 buttons that allow you to perform certain options :
+At the top of your device configuration page, there are 3 buttons that let you access certain options:
 
--   Duplicate : duplicates equipment
--   configure (small toothed wheels) : same principle as for the commands, it allows an advanced configuration of the equipment
+-   Duplicate: allows you to duplicate the device
+-   Configure (small notched wheels): Same principle as for commands; this allows for advanced configuration of the equipment
 
-## Inclusion of edisio equipment
+## Adding an Edisio device
 
-Adding Edisio equipment is very simple, you just have to go into inclusion mode and wait for the equipment to send a message, when that is the case Jeedom will tell you that it has included new equipment and will create it automatically.
+Adding an Edisio device is very simple: just switch to inclusion mode and wait for the device to send a message. When it does, Jeedom will notify you that it has added a new device and will automatically create it.
 
 # List of compatible modules
 
-You will find the list of compatible modules [here](https://doc.jeedom.com/en_US/edisio/equipement.compatible)
+Here is a list of compatible modules [here](https://doc.jeedom.com/en_US/edisio/equipement.compatible)

@@ -1,107 +1,107 @@
 # Edisio
 
-Plugin para usar el protocolo Edisio con Jeedom
+Complemento que permite utilizar el protocolo Edisio con Jeedom
 
-# Configuration
+# Configuración
 
-El complemento edisio le permite comunicarse con todos los periféricos compatibles con el módulo edisio USB.
+El complemento edisio permite comunicarse con todos los dispositivos compatibles con el módulo USB de edisio.
 
-## Configuración del plugin
+## Configuración del complemento
 
-Después de descargar el complemento, solo necesita activarlo y configurar el puerto en automático. Después de salvar al demonio debería lanzar. El complemento ya está configurado de manera predeterminada; no tienes que hacer nada más. Sin embargo, puede modificar esta configuración. Aquí está el detalle (algunos parámetros solo pueden ser visibles en modo experto) :
+Una vez descargado el complemento, solo tienes que activarlo y configurar el puerto en «auto». Tras guardar los cambios, el servicio debería iniciarse. El complemento ya viene configurado por defecto, por lo que no tienes que hacer nada más. No obstante, puedes modificar esta configuración. A continuación te mostramos los detalles (algunos parámetros solo son visibles en modo experto):
 
 ![edisio1](../images/edisio1.JPG)
 
--   **Dependencias** : Esta parte le proporciona el estado de las dependencias. Si no están bien, puede iniciarlas manualmente o esperar 5 minutos, Jeedom las iniciará por sí mismo.
--   **Demonio** : Esta parte le da el estado del demonio (tanto local como remoto), si no está bien, puede iniciarlo a mano o esperar 5 minutos, Jeedom lo iniciará solo.
--   **Configuración** : Esta parte le permite configurar los parámetros generales del complemento.
-    -   *Prohibir las siguientes identificaciones* : permite dar una lista de identificadores de edición a Jeedom para que no cree el equipo correspondiente. Los identificadores deben estar separados por espacios. Ejemplo : "1356AD87 DB54AF".
--   **Demonio local** : parámetros de configuración locales (o remotos, según el título) del demonio.
-    -   *Puerto EDISIO* : el puerto USB en el que está conectada su interfaz edisio.
-        > **Punta**
-        >
-        > Si no sabe qué puerto USB se utiliza, simplemente puede indicar "Auto".
-    -   *Puerto de socket interno (modificación peligrosa, debe ser el mismo valor en todos los Jeedoms deportados edisio)* : permite modificar el puerto de comunicación interna del demonio.
+-   **Dependencias**: en esta sección se muestra el estado de las dependencias; si no están correctas, puedes iniciarlas manualmente o esperar 5 minutos, y Jeedom las iniciará por sí mismo.
+-   **Demonio**: esta sección te muestra el estado del demonio (tanto en modo local como remoto); si no está en orden, puedes iniciarlo manualmente o esperar 5 minutos, y Jeedom lo iniciará por sí solo.
+-   **Configuración**: esta sección permite configurar los parámetros generales del complemento.
+    -   *Excluir los siguientes ID*: permite proporcionar una lista de identificadores de Edisio a Jeedom para que este no cree los dispositivos correspondientes. Los identificadores deben estar separados por espacios. Ejemplo: «1356AD87 DB54AF».
+-   **Demonio local**: parámetros de configuración local (o remota, según el título) del demonio.
+    -   *Puerto edisio*: el puerto USB al que está conectada tu interfaz edisio.
+        > **Consejo**
+>
+        > Si no sabes qué puerto USB se utiliza, puedes seleccionar simplemente «Auto».
+    -   *Puerto interno (modificación peligrosa, debe tener el mismo valor en todos los Jeedom remotos edisio)*: permite modificar el puerto de comunicación interno del demonio.
 
 > **Importante**
 >
-> Cambie solo si sabe lo que está haciendo.
+> No lo cambies a menos que sepas lo que estás haciendo.
 
-Para iniciar el demonio en depuración es suficiente a nivel de la configuración de los registros del complemento para poner en depuración, guardar y volver a iniciar el demonio.
+Para iniciar el demonio en modo de depuración, basta con activar el modo de depuración en la configuración de los registros del complemento, guardar los cambios y reiniciar el demonio.
 
 > **Importante**
 >
-> En este modo, el demonio es muy hablador. Una vez que finalice la depuración, no olvide hacer clic en "Reiniciar" para salir del modo de depuración !!
+> En este modo, el demonio es muy «hablador». Una vez finalizada la depuración, ¡no olvides hacer clic en «Reiniciar» para salir del modo de depuración!
 
-## Configuración del equipo
+## Configuración de los dispositivos
 
-Se puede acceder a la configuración del equipo edisio desde el menú de complementos :
+Se puede acceder a la configuración de los dispositivos edisio desde el menú del complemento:
 
 ![edisio10](../images/edisio10.JPG)
 
-Así es como se ve la página del complemento edisio (aquí con 4 dispositivos ya) :
+Así es como se ve la página del plugin Edisio (aquí ya con cuatro dispositivos):
 
 ![edisio2](../images/edisio2.JPG)
 
-> **Punta**
+> **Consejo**
 >
-> Como en muchos lugares de Jeedom, al colocar el mouse en el extremo izquierdo aparece un menú de acceso rápido (desde tus perfiles siempre puedes dejarlo visible)
+> Al igual que en muchos otros lugares de Jeedom, al colocar el ratón en el extremo izquierdo aparece un menú de acceso rápido (puedes configurarlo en tu perfil para que esté siempre visible).
 
-Lo encuentras aqui :
+Aquí encontrarás:
 
--   un botón para crear equipos manualmente
--   un botón para cambiar a inclusión
+-   un botón para crear un dispositivo manualmente
+-   un botón para activar el modo de inclusión
 -   un botón para mostrar la configuración del complemento
--   un botón que le brinda el estado de salud de todos sus equipos Edisio
--   finalmente a continuación encontrará la lista de su equipo
+-   un botón que te muestra el estado de todos tus dispositivos Edisio
+-   Por último, más abajo encontrarás la lista de tus dispositivos
 
-Una vez que haces clic en uno de ellos, obtienes :
+Al hacer clic en cualquiera de ellos, aparecerá lo siguiente:
 
 ![edisio3](../images/edisio3.JPG)
 
-Aquí encontrarás toda la configuración de tu equipo :
+Aquí encontrarás toda la configuración de tu equipo:
 
--   Nombre del dispositivo EDISIO : nombre de su equipo edisio
--   Identificación : La identificación de su sonda (se debe cambiar solo con pleno conocimiento de los hechos))
--   Activar : activa su equipo
--   Visible : lo hace visible en el tablero
--   Objeto padre : indica el objeto padre al que pertenece el equipo
--   Categoría : categorías de equipos (puede pertenecer a varias categorías)
--   No comprobar la batería : le dice a Jeedom que no le avise si el equipo envía un marco de batería baja (algunos módulos no manejan esta información correctamente y generan alertas falsas)
--   Tiempo máximo permitido entre 2 mensajes (min) : El tiempo máximo permitido entre 2 mensajes antes de que Jeedom declare el equipo como tiempo de espera". Atención, este parámetro requiere haber configurado la opción "Forzar la repetición de mensajes cada (min)" y debe ser mayor que este valor
--   Comentario : le permite poner comentarios en el equipo (ej : batería cambiada en XX / XX /XXXX)
--   Dispositivos : le permite definir el modelo de su equipo (para ser configurado solo para la creación manual de equipos, en Jeedom automático configura este campo solo)
--   Creación : le da la fecha de creación del equipo
--   Comunicación : le da la fecha de la última comunicación con el equipo (por ejemplo, puede estar vacío en el caso de un enchufe))
--   Batería : nivel de batería del equipo
--   Estado : estado del equipo (puede ser tiempo de espera, por ejemplo)
+-   Nombre del dispositivo edisio: nombre de tu dispositivo edisio
+-   ID: el identificador de tu sensor (no lo modifiques a menos que sepas lo que estás haciendo)
+-   Activar: permite poner en funcionamiento tu equipo
+-   Visible: lo muestra en el panel de control
+-   Objeto principal: indica el objeto principal al que pertenece el equipo
+-   Categoría: las categorías del equipo (puede pertenecer a varias categorías)
+-   No comprobar la batería: indica a Jeedom que no te avise si el dispositivo envía un mensaje de batería baja (algunos módulos no gestionan correctamente esta información y generan falsas alertas)
+-   Tiempo máximo permitido entre dos mensajes (min): el tiempo máximo permitido entre dos mensajes antes de que Jeedom declare que el dispositivo ha entrado en «timeout». Atención: este parámetro requiere que se haya configurado la opción «Forzar la repetición de los mensajes cada (min)» y debe ser superior a ese valor.
+-   Comentario: te permite añadir comentarios sobre el equipo (p. ej.: pila cambiada el XX/XX/XXXX)
+-   Equipo: permite definir el modelo de tu equipo (solo hay que configurarlo si se crea un equipo manualmente; si se hace de forma automática, Jeedom configura este campo por sí solo)
+-   Creación: te indica la fecha de creación del equipo
+-   Comunicación: te indica la fecha de la última comunicación con el dispositivo (puede estar en blanco en el caso de un enchufe, por ejemplo)
+-   Batería: nivel de batería del equipo
+-   Estado: estado del equipo (puede ser, por ejemplo, un tiempo de espera)
 
-A continuación encontrará la lista de pedidos :
+A continuación encontrarás la lista de comandos:
 
--   el nombre que se muestra en el tablero
--   tipo y subtipo
--   la clave de información si es una información, o el código hexadecimal para enviar cuando es una acción. Las configuraciones permiten que estos campos se completen automáticamente (debe crear el equipo, elegir la configuración y luego guardar)
--   "Valor de retroalimentación de estado "y" Duración antes de la retroalimentación de estado" : permite indicar a Jeedom que después de un cambio en la información, su valor debe volver a Y, X min después del cambio. Ejemplo : en el caso de un detector de presencia que emite solo durante una detección de presencia, es útil establecer, por ejemplo, 0 en valor y 4 en duración, de modo que 4 minutos después de una detección de movimiento (y s ' no ha habido noticias desde entonces) Jeedom restablece el valor de la información a 0 (no se detecta más movimiento)
--   Guardar historial : permite historizar los datos
--   Mostrar : permite mostrar los datos en el tablero
--   Evento : en el caso de edisio, esta casilla siempre debe estar marcada porque no puede consultar un módulo edisio
--   Unidad : unidad de datos (puede estar vacía)
--   min / max : límites de datos (pueden estar vacíos)
--   Configuración avanzada (ruedas pequeñas con muescas) : muestra la configuración avanzada del comando (método de registro, widget, etc.))
--   Probar : Se usa para probar el comando
--   Eliminar (firmar -) : permite eliminar el comando
+-   el nombre que aparece en el panel de control
+-   el tipo y el subtipo
+-   la clave de la información, si se trata de un dato, o bien el código hexadecimal que hay que enviar cuando se trata de una acción. Las configuraciones permiten rellenar estos campos automáticamente (hay que crear el dispositivo, elegir la configuración y, a continuación, guardar).
+-   «Valor de retorno de estado» y «Duración antes del retorno de estado»: permiten indicar a Jeedom que, tras un cambio en la información, su valor debe volver a Y, X minutos después del cambio. Ejemplo: en el caso de un detector de presencia que solo emite una señal cuando detecta presencia, resulta útil establecer, por ejemplo, 0 como valor y 4 como duración, de modo que, 4 minutos después de detectar un movimiento (y si no se han producido más desde entonces), Jeedom restablezca el valor de la información a 0 (ya no se detecta movimiento).
+-   registrar en el historial: permite registrar los datos en el historial
+-   Mostrar: permite mostrar los datos en el panel de control
+-   evento: en el caso de Edisio, esta casilla debe estar siempre marcada, ya que no se puede consultar un módulo Edisio
+-   unidad: unidad de datos (puede estar vacía)
+-   mín./máx.: límites del dato (pueden estar vacíos)
+-   configuración avanzada (ruedecillas dentadas): permite mostrar la configuración avanzada del control (método de registro histórico, widget…​)
+-   Probar: permite probar el comando
+-   eliminar (signo -): permite eliminar el comando
 
-## Operación en equipos edisio
+## Intervención en los equipos de Edisio
 
-En la parte superior de la página de configuración de su equipo, tiene 3 botones que le permiten realizar ciertas opciones :
+En la parte superior de la página de configuración del equipo, hay tres botones que permiten activar determinadas opciones:
 
--   Duplicar : equipo duplicado
--   configurar (ruedas dentadas pequeñas) : mismo principio que para los comandos, permite una configuración avanzada del equipo
+-   Duplicar: permite duplicar el equipo
+-   configurar (ruedecillas dentadas): el mismo principio que para los mandos; permite una configuración avanzada del equipo
 
-## Inclusión de equipos edisio
+## Inclusión de un equipo Edisio
 
-Agregar el equipo Edisio es muy simple, solo tiene que pasar al modo de inclusión y esperar a que el equipo envíe un mensaje, cuando ese sea el caso, Jeedom le dirá que ha incluido un nuevo equipo y lo creará. automáticamente.
+Añadir un dispositivo Edisio es muy sencillo: solo hay que pasar al modo de inclusión y esperar a que el dispositivo envíe un mensaje; cuando lo haga, Jeedom te indicará que ha incluido un nuevo dispositivo y lo creará automáticamente.
 
 # Lista de módulos compatibles
 
-Encontrará la lista de módulos compatibles [aquí](https://doc.jeedom.com/es_ES/edisio/equipement.compatible)
+Aquí encontrarás la lista de módulos compatibles [aquí](https://doc.jeedom.com/es_ES/edisio/equipement.compatible)
